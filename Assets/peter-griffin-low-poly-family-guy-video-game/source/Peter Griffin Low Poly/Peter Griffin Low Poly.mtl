@@ -1,0 +1,42 @@
+# Blender 4.0.1 MTL File: 'None'
+# www.blender.org
+
+newmtl Tex_0001_0_dds.001
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/gutod/OneDrive/Documentos/Peter Griffin/Low Poly/Tex_0001_0.png
+
+newmtl Tex_0009_0_dds.001
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/gutod/OneDrive/Documentos/Peter Griffin/Low Poly/Tex_0009_0.png
+
+newmtl Tex_0058_0_dds.001
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+illum 1
+map_Kd C:/Users/gutod/OneDrive/Documentos/Peter Griffin/Low Poly/Tex_0058_0.png
+map_d C:/Users/gutod/OneDrive/Documentos/Peter Griffin/Low Poly/Tex_0058_0.png
+
+newmtl Tex_0279_0_dds.001
+Ns 96.078453
+Ka 1.000000 1.000000 1.000000
+Ks 0.000000 0.000000 0.000000
+Ke 0.000000 0.000000 0.000000
+Ni 1.000000
+d 1.000000
+illum 1
+map_Kd C:/Users/gutod/OneDrive/Documentos/Peter Griffin/Mouths/Tex_0279_0.png
